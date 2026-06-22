@@ -32,3 +32,6 @@ Thumbs.db
 
 # Generated projects (runtime output of the pipeline)
 /generated/
+
+# Local agent memory notes — not part of the project
+/memory/
