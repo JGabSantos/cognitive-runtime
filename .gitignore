@@ -1,0 +1,34 @@
+# Secrets — never commit
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / frontend tooling
+frontend/node_modules/
+frontend/.vite/
+npm-debug.log*
+
+# Build output is committed on purpose (app/static is served by FastAPI and
+# baked into the Docker image), so it is intentionally NOT ignored here.
+
+# OS / editor / local agent config
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+*.swp
+
+# Generated projects (runtime output of the pipeline)
+/generated/
